@@ -109,7 +109,7 @@ glslc shader.frag -o shader.frag.spv
 
 ## Architecture Notes
 
-This port preserves the original Android Aura architecture while adapting platform-specific components:
+This port preserves the original Android architecture while adapting platform-specific components:
 
 - `android_main` → `WinMain`
 - `ANativeWindow` → `HWND`
